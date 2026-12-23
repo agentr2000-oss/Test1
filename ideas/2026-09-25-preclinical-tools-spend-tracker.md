@@ -66,6 +66,12 @@ A tracker of leading indicators for preclinical tools and equipment spend (the p
     - Labcorp's book-to-bill is above 1 like Charles River's, but Chinese preclinical labs are booming (Joinn backlog +61%).
     - Why NIH success rates fell: more applications (R01 applications 37k → 42k) chasing the same money, and NCI's funding cutoff dropped to the 4th percentile.
   - **Couldn't get:** FDA pre-IND meeting counts, which only appear in PDF reports.
+- First live data and new charts (2026-12-23). FRED, ClinicalTrials.gov and NIH RePORTER finally ran for real, so 15 more series have numbers and the page got three new monthly charts:
+  - **New NIH grants per month:** 3,179 new awards in Sep–Nov 2026, +35% on a year earlier. But that's against the Oct–Nov 2025 shutdown months (4 and 2 awards), so it flatters. S10 shared-instrument grants: 168 in the last 12 months ($113m) vs 128 the year before.
+  - **US instrument factory orders** (Census M3): $30.9bn in Aug–Oct 2026, +6% y/y, with $38.5bn unfilled. It's a broad bucket (medical and industrial instruments too), so read it as the wider instrument cycle.
+  - **US Phase 1 starts** (industry sponsor, US site): 201 in Sep–Nov 2026, +4% y/y. These are the programmes that made it through preclinical work. Recent months revise up as sponsors register late.
+  - The NIH small-business grants chart has data now too.
+  - The SEC, Census and permit series still wait for a `tracker.py fetch` that can reach those sites. The SEC ones need a contact name and email in the request.
 
 ## Why it's interesting
 
@@ -77,6 +83,9 @@ Tools stocks and lab suppliers swing hard on funding cycles: the 2021 biotech bo
 - NIH RePORTER (grant awards): https://reporter.nih.gov/
 - Charles River DSA book-to-bill, the cleanest direct preclinical demand read: https://ir.criver.com/
 - FRED instrument orders (Census M3, A34KNO): https://fred.stlouisfed.org/series/A34KNO
+- FRED instrument unfilled orders (Census M3, A34KUO): https://fred.stlouisfed.org/series/A34KUO
+- ClinicalTrials.gov API (Phase 1 starts): https://clinicaltrials.gov/data-api/api
+- NIH RePORTER API (new, S10 and small-business awards by month): https://api.reporter.nih.gov/
 - SEC Form D data sets (private biotech raises): https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets
 - Daily Treasury Statement (NIH cash actually paid out): https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/
 - Grants.gov (NIH and NSF funding notices): https://www.grants.gov/
